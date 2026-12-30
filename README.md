@@ -1,5 +1,6 @@
 <div align="center">
 
+<img src="profile/logo.png" alt="XELVORIN" width="180">
 
 <h1>X E L V O R I N</h1>
 
